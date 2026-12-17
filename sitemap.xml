@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://www.example.com/</loc></url>
+<url><loc>https://www.example.com/about.html</loc></url>
+<url><loc>https://www.example.com/services.html</loc></url>
+<url><loc>https://www.example.com/services/seo.html</loc></url>
+<url><loc>https://www.example.com/services/web-development.html</loc></url>
+<url><loc>https://www.example.com/services/ppc.html</loc></url>
+<url><loc>https://www.example.com/services/meta-ads.html</loc></url>
+<url><loc>https://www.example.com/services/google-my-business.html</loc></url>
+<url><loc>https://www.example.com/services/social-media.html</loc></url>
+<url><loc>https://www.example.com/services/content-marketing.html</loc></url>
+<url><loc>https://www.example.com/contact.html</loc></url>
+</urlset>
